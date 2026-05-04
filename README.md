@@ -1,4 +1,4 @@
-# 🍽️ Zomato Restaurant Data Analysis
+# Zomato Restaurant Data Analysis
 
 ## Overview
 Cleaned and analysed a 10,000+ row Zomato restaurant dataset using Python.
